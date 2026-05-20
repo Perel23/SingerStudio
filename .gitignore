@@ -1,0 +1,22 @@
+# Model files — large, regenerate with convert_crepe.py
+model.h5
+Sources/SingerStudio/CREPE.mlpackage
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv_convert/
+venv/

@@ -1,0 +1,34 @@
+name: SingerStudio
+options:
+  bundleIdPrefix: com.singerstudio
+  deploymentTarget:
+    iOS: "16.0"
+
+packages:
+  AudioKit:
+    url: https://github.com/AudioKit/AudioKit
+    from: "5.6.0"
+  SoundpipeAudioKit:
+    url: https://github.com/AudioKit/SoundpipeAudioKit
+    from: "5.6.0"
+
+targets:
+  SingerStudio:
+    type: application
+    platform: iOS
+    sources: Sources/SingerStudio
+    info:
+      path: Sources/SingerStudio/Info.plist
+      properties:
+        NSMicrophoneUsageDescription: "SingerStudio needs the microphone to track your pitch in real time."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    dependencies:
+      - package: AudioKit
+      - package: SoundpipeAudioKit
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.singerstudio.SingerStudio
+      SWIFT_VERSION: "5.9"
+      TARGETED_DEVICE_FAMILY: "1"
+      DEVELOPMENT_TEAM: ""
